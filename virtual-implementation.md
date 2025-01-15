@@ -41,6 +41,11 @@ LEVELER:
 SEEDER:
 ![image](https://github.com/user-attachments/assets/60eb351d-802b-4233-9a0b-8e03f9f89c20)
 ![image](https://github.com/user-attachments/assets/983320fb-856e-4d2d-991f-ded9803cf31d)
+FINAL MODEL:
+![image](https://github.com/user-attachments/assets/9f851139-733b-4925-a48d-e9a793967282)
+CIRCUIT DIAGRAM:
+![image](https://github.com/user-attachments/assets/c318c8f3-8e0e-4a8f-8798-616002fed74d)
+
 
 
 
